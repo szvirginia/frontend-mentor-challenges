@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.background {
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.content-container {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 800px;
+}
+
+.title {
+    width: 100%;
+    font-size: 32px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+p {
+    width: 100%;
+    font-size: 14px;
+    margin: 20px 0;
+    line-height: 1.6;
+    color: hsl(30, 10%, 34%);
+}
+
+.prep {
+    width: 100%;
+    padding: 25px;
+    color: hsl(332, 51%, 32%);
+    background-color: hsl(318, 100%, 97%, 0.5);
+}
+
+ul {
+    padding: 15px;
+    line-height: 2;
+}
+
+.mod-color {
+    color: hsl(30, 10%, 34%);
+    margin-left: 25px;
+}
+
+.ingredients {
+    width: 100%;
+    margin-top: 20px;
+    color: hsl(14, 45%, 36%);
+    line-height: 2;
+    border-bottom: 0.5px solid hsl(14, 45%, 36%, 0.1);
+}
+
+.mod-margin {
+    margin-left: 20px;
+}
+
+.instructions {
+    width: 100%;
+    margin-top: 20px;
+    color: hsl(14, 45%, 36%);
+    line-height: 2;
+    border-bottom: 0.5px solid hsl(14, 45%, 36%, 0.1);
+}
+
+.text-deco {
+    list-style-type: number;
+    margin-left: 25px;
+}
+
+.text-deco li {
+    padding-left: 15px;
+    margin-bottom: 10px;
+}
+
+
+.text-deco li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+.nutrition {
+    width: 100%;
+    margin-top: 20px;
+    color: hsl(14, 45%, 36%);
+    line-height: 2;
+}
+
+table {
+    width: 100%;
+    color: hsl(30, 10%, 34%);
+    line-height: 3;
+    border-collapse: collapse;
+}
+
+table tr {
+    border-bottom: 1px solid hsl(30, 54%, 90%);
+}
+
+table tr:last-child {
+    border-bottom: none;
+}
